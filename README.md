@@ -31,7 +31,7 @@ Soy técnico en programación. Tengo 2 años de experiencia en proyectos y prác
 ### Aplicaciones
 <table>
 <tr>
-<td align="center" width="300"><br><img src="https://figuedelmen.github.io/logos/avalonia.png" width="44" height="44" alt=""><br><b>Avalonia</b><br><sub>MVVM</sub></td>
+<td align="center" width="300"><br><img src="https://figuedelmen.github.io/logos/avalonia.png" width="44" height="44" alt=""><br><b>Avalonia</b><br><sub></sub></td>
 <td align="center" width="300"><br><img src="https://figuedelmen.github.io/logos/maui.png" width="44" height="44" alt=""><br><b>MAUI</b><br><sub>Básico</sub></td>
 <td align="center" width="300"><br><img src="https://cdn.simpleicons.org/ffmpeg/007808" width="44" height="44" alt=""><br><b>FFmpeg</b><br><sub>Imagen y video</sub></td>
 </tr>
